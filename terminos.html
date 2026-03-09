@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <title>JUNES</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<!--- Un modal de ayuda en linea --->
+<!--- El modal es como una ventana emergente que evita que se interactué con la página hasta que se cierre--->
+<div id="modalAyuda" class="modal">
+    <div class="modal-contenido">
+        <h3>Ayuda en línea</h3>
+        <p>
+            Para asistencia inmediata, comunícate con nosotros al:
+        </p>
+        <p class="telefono">
+            📞 +502 4608-9913
+        </p>
+        <button id="cerrarModal" class="btn">Cerrar</button>
+    </div>
+</div>
+
+<body>
+
+    <header class = "header">
+        <div class = "contenido-header contenedor">
+            <div class = "logo">
+                <img src = "img/logo-empresa.png" alt="Logo de la empresa" class = "logo-empresa">
+                <h1 class = "nombre-sitio"><span>JUNES</span> Materiales de construcción</h1>
+                <div class = "musica">
+                    <button id="pone-la-musica">▶</button>
+                    <audio id="audio">
+                        <source src="audio/Junes.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </div>
+        </div>  
+    </header>
+    
+    <div class="contenedor-navegacion">
+        <nav class="navegacion-principal contenedor">
+
+            <button class="menu-toggle" aria-label="Abrir menu">
+                <span> </span>
+                <span> </span>
+                <span> </span>
+            </button>
+
+            <div class="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="productos.html">Productos</a>
+                <div class = "menu-categorias">
+                <a href="categorias.html" class="categoria-toggle">Categorías ▼</a>
+                <div class = "submenu-categorias">
+                    <a href="categorias.html#cerrajeria-y-seguridad">Cerrajería y seguridad</a>
+                    <a href="categorias.html#ferreteria">Ferretería</a>
+                    <a href="categorias.html#herramientas-manuales">Herramientas Manuales</a>
+                    <a href="categorias.html#herramientas-electricas">Herramientas Eléctricas</a>
+                    <a href="categorias.html#hogar">Hogar</a>
+                    <a href="categorias.html#materiales-de-construccion">Materiales de construcción</a>
+                    <a href="categorias.html#pinturas-y-acabados">Pinturas y acabados</a>
+                    <a href="categorias.html#seguridad-industrial">Seguridad Industrial</a>
+                </div>
+            </div>
+            </div>
+        </nav>
+    </div>
+
+    <div class="hero">
+        <p>Las mejores herramientas, para los mejores proyectos</p>
+    </div>
+
+    <main class="contenedor contenido-principal">
+        <section>
+            <h2>Términos y Condiciones de Uso</h2>
+
+            <p>
+                Bienvenido al sitio web de <strong>JUNES Materiales de Construcción</strong>.
+                Al acceder y utilizar este sitio web, usted acepta cumplir con los siguientes
+                términos y condiciones. Si no está de acuerdo con alguno de ellos, le recomendamos
+                no utilizar este sitio.
+            </p>
+
+            <h3>Uso del sitio web</h3>
+            <p>
+                El contenido de este sitio web tiene como finalidad brindar información general
+                sobre nuestros productos, servicios y actividades comerciales. JUNES se reserva
+                el derecho de modificar, actualizar o eliminar cualquier contenido sin previo aviso.
+            </p>
+
+            <h3>Productos y precios</h3>
+            <p>
+                Los precios y descripciones de los productos mostrados en este sitio son referenciales
+                y pueden variar según disponibilidad, proveedor o promociones vigentes. JUNES no
+                garantiza que toda la información esté actualizada en tiempo real.
+            </p>
+
+            <h3>Responsabilidad</h3>
+            <p>
+                JUNES no se hace responsable por daños directos o indirectos derivados del uso
+                de la información contenida en este sitio web. El uso de los productos adquiridos
+                es responsabilidad del cliente, quien debe seguir las recomendaciones de seguridad
+                correspondientes.
+            </p>
+
+            <h3>Propiedad intelectual</h3>
+            <p>
+                Todos los textos, imágenes, logotipos, diseños y elementos gráficos presentes en
+                este sitio web son propiedad de JUNES o se utilizan con fines académicos y demostrativos.
+                Queda prohibida su reproducción total o parcial sin autorización previa.
+            </p>
+
+            <h3>Enlaces externos</h3>
+            <p>
+                Este sitio puede contener enlaces a páginas externas. JUNES no se responsabiliza
+                por el contenido, políticas o prácticas de dichos sitios.
+            </p>
+
+            <h3>Modificaciones a los términos</h3>
+            <p>
+                JUNES se reserva el derecho de modificar estos términos y condiciones en cualquier
+                momento. Las modificaciones entrarán en vigor a partir de su publicación en el sitio web.
+            </p>
+
+            <h3>Contacto</h3>
+            <p>
+                Para cualquier duda relacionada con estos términos y condiciones, puede comunicarse
+                con nosotros a través de nuestros canales de contacto oficiales.
+            </p>
+        </section>
+    </main>
+
+
+    <footer class="site-footer">
+        <div class="grid-footer contenedor">
+            <div>
+                <h3>Contacto</h3>
+                <nav class="footer-menu">
+                    <a>☎️ 1722</a>
+                    <a>📱 +502 4608-9913</a>
+                    <a>🗺️  Santa Lucía Cotz, Escuintla, 7-139, Zona 1</a>
+                    <a>📬 callcenterjunes@jmc.gt</a>
+                </nav>
+            </div>
+
+            <div>
+                <h3>¡Cónocenos!</h3>
+                <nav class="footer-menu">
+                    <a href="nosotros.html#nosotros" class = "cambio-realizado">Nuestra Historia</a>
+                    <a href="nosotros.html#mision">Misión, Visión y Valores</a>
+                    <a href="nosotros.html#laburo" class = "cambio-realizado">Trabaja con nosotros</a>
+                </nav>
+            </div>
+
+            <div>
+                <h3>Soporte</h3>
+                <nav class="footer-menu">
+                    <a href="faq.html">Preguntas Frecuentes</a>
+                    <a href="#" id ="ayudaBtn">Ayuda en linea</a>
+                </nav>
+            </div>
+            
+            <div>
+                <h3>Información</h3>
+                <nav class="footer-menu">
+                    <a href="terminos.html">Términos y Condiciones</a>
+                    <a href="privacidad.html">Política de Privacidad y Seguridad</a>
+                </nav>
+            </div>
+        </div>
+
+        <p class="copyright">Todos los derechos reservados &copy; Tienda de Materiales de Construcción JUNES</p>
+    </footer>
+<script src="js/scripts.js"></script>
+</body>
+</html>

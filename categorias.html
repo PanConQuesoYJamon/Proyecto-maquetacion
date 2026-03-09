@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <title>JUNES</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<!--- Un modal de ayuda en linea --->
+<!--- El modal es como una ventana emergente que evita que se interactué con la página hasta que se cierre--->
+<div id="modalAyuda" class="modal">
+    <div class="modal-contenido">
+        <h3>Ayuda en línea</h3>
+        <p>
+            Para asistencia inmediata, comunícate con nosotros al:
+        </p>
+        <p class="telefono">
+            📞 +502 4608-9913
+        </p>
+        <button id="cerrarModal" class="btn">Cerrar</button>
+    </div>
+</div>
+
+<body>
+
+    <header class = "header">
+        <div class = "contenido-header contenedor">
+            <div class = "logo">
+                <img src = "img/logo-empresa.png" alt="Logo de la empresa" class = "logo-empresa">
+                <h1 class = "nombre-sitio"><span>JUNES</span> Materiales de construcción</h1>
+                <div class = "musica">
+                    <button id="pone-la-musica">▶</button>
+                    <audio id="audio">
+                        <source src="audio/Junes.mp3" type="audio/mpeg">
+                    </audio>
+                </div>
+            </div>
+        </div>  
+    </header>
+
+    <div class="contenedor-navegacion">
+        <nav class="navegacion-principal contenedor">
+
+            <button class="menu-toggle" aria-label="Abrir menu">
+                <span> </span>
+                <span> </span>
+                <span> </span>
+            </button>
+
+            <div class="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="productos.html">Productos</a>
+                <div class = "menu-categorias">
+                <a href="categorias.html" class="categoria-toggle">Categorías ▼</a>
+                <div class = "submenu-categorias">
+                    <a href="categorias.html#cerrajeria-y-seguridad">Cerrajería y seguridad</a>
+                    <a href="categorias.html#ferreteria">Ferretería</a>
+                    <a href="categorias.html#herramientas-manuales">Herramientas Manuales</a>
+                    <a href="categorias.html#herramientas-electricas">Herramientas Eléctricas</a>
+                    <a href="categorias.html#hogar">Hogar</a>
+                    <a href="categorias.html#materiales-de-construccion">Materiales de construcción</a>
+                    <a href="categorias.html#pinturas-y-acabados">Pinturas y acabados</a>
+                    <a href="categorias.html#seguridad-industrial">Seguridad Industrial</a>
+                </div>
+            </div>
+            </div>
+        </nav>
+    </div>
+
+    <div class="hero">
+        <p>Las mejores herramientas, para los mejores proyectos</p>
+    </div>
+
+    <main class="contenedor categorias-principales">
+        <h2 class="text-center">Categorías</h2>
+        <section class="grid-categorias">
+            <article id="materiales-de-construccion" class="categoria-principal">
+                <img src="img/contruccion.jpeg" alt="Materiales de construcción">
+                <h3>Materiales de construcción</h3>
+                <ul>
+                    <li>En esta categoría encontrarás los materiales esenciales para todo tipo de obras y proyectos de construcción.</li>
+                </ul>
+                <a href="productos.html#materiales" class="btn">Ver categoría</a>
+            </article>
+            
+            <article id="herramientas-manuales" class="categoria-principal">
+                <img src="img/herramientas-manuales.jpeg" alt="Herramientas manuales">
+                <h3>Herramientas manuales</h3>
+                <ul>
+                    <li>Contamos con una amplia variedad de herramientas manuales diseñadas para facilitar trabajos de construcción, mantenimiento y jardinería.</li>
+                </ul>
+                <a href="productos.html#manuales" class="btn">Ver categoría</a>
+            </article>
+
+            <article id="herramientas-electricas" class="categoria-principal">
+                <img src="img/herramientas-electricas.jpeg" alt="Herramientas eléctricas">
+                <h3>Herramientas eléctricas</h3>
+                <ul>
+                    <li>Nuestra selección de herramientas eléctricas y accesorios está pensada para trabajos que requieren mayor potencia y eficiencia.</li>
+                </ul>
+            <a href="productos.html#electricas" class="btn">Ver categoría</a>
+            </article>
+
+            <article id="cerrajeria-y-seguridad" class="categoria-principal">
+                <img src="img/cerrajeria.jpeg" alt="Cerrajería y Seguridad">
+                <h3>Cerrajería y Seguridad</h3>
+                <ul>
+                    <li>Esta categoría reúne soluciones para la protección y seguridad de hogares y negocios.</li>
+                </ul>
+                <a href="productos.html#cerrajeria" class="btn">Ver categoría</a>
+            </article>
+
+            <article id="ferreteria" class="categoria-principal">
+                <img src="img/ferreteria.jpeg" alt="Ferretería">
+                <h3>Ferretería</h3>
+                <ul>
+                    <li>Aquí encontrarás una variedad de artículos esenciales para reparaciones y trabajos generales.</li>
+                </ul>
+                <a href="productos.html#ferreteria" class="btn">Ver categoría</a>
+            </article>
+
+            <article id="hogar" class="categoria-principal">
+                <img src="img/hogar.jpeg" alt="Hogar">
+                <h3>Hogar</h3>
+                <ul>
+                    <li>Esta categoría está enfocada en productos útiles para el mantenimiento y mejora del hogar.</li>
+                </ul>
+                <a href="productos.html#hogar" class="btn">Ver categoría</a>
+            </article>
+
+            <article id="pinturas-y-acabados"class="categoria-principal">
+                <img src="img/pintura.jpeg" alt="Pinturas y Acabados">
+                <h3>Pinturas y Acabados</h3>
+                <ul>
+                    <li>En esta sección ofrecemos productos para dar el acabado final a tus proyectos.</li>
+                </ul>
+                <a href="productos.html#pinturas" class="btn">Ver categoría</a>
+            </article>
+
+            <article id="seguridad-industrial" class="categoria-principal">
+                <img src="img/carretilla.jpeg" alt="Seguridad Industrial">
+                <h3>Seguridad Industrial</h3>
+                <ul>
+                    <li>La seguridad es una prioridad en cualquier trabajo.</li>
+                </ul>
+                <a href="productos.html#seguridad" class="btn">Ver categoría</a>
+            </article>
+
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="grid-footer contenedor">
+            <div>
+                <h3>Contacto</h3>
+                <nav class="footer-menu">
+                    <a>☎️ 1722</a>
+                    <a>📱 +502 4608-9913</a>
+                    <a>🗺️  Santa Lucía Cotz, Escuintla, 7-139, Zona 1</a>
+                    <a>📬 callcenterjunes@jmc.gt</a>
+                </nav>
+            </div>
+
+            <div>
+                <h3>¡Cónocenos!</h3>
+                <nav class="footer-menu">
+                    <a href="nosotros.html#nosotros" class = "cambio-realizado">Nuestra Historia</a>
+                    <a href="nosotros.html#mision">Misión, Visión y Valores</a>
+                    <a href="nosotros.html#laburo" class = "cambio-realizado">Trabaja con nosotros</a>
+                </nav>
+            </div>
+
+            <div>
+                <h3>Soporte</h3>
+                <nav class="footer-menu">
+                    <a href="faq.html">Preguntas Frecuentes</a>
+                    <a href="#" id ="ayudaBtn">Ayuda en linea</a>
+                </nav>
+            </div>
+            
+            <div>
+                <h3>Información</h3>
+                <nav class="footer-menu">
+                    <a href="terminos.html">Términos y Condiciones</a>
+                    <a href="privacidad.html">Política de Privacidad y Seguridad</a>
+                </nav>
+            </div>
+        </div>
+
+        <p class="copyright">Todos los derechos reservados &copy; Tienda de Materiales de Construcción JUNES</p>
+    </footer>
+<script src="js/scripts.js"></script>
+</body>
+</html>

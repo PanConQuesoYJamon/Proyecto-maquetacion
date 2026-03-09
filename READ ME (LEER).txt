@@ -1,0 +1,110 @@
+Hola Inge, ¿Cómo está?
+Este es el archivo READ ME sobre la documentación del proyecto MAQUETACIÓN WEB, suena bien robótico para que sea serio
+Nota de la segunda entrega del proyecto:
+En la primera entrega, la página producto tiene los comentarios <!--- Producto 1 ---> y así, lo escribí de esta manera, porque estaba confundiendo mucho los productos, así que lo hice así para evitar confusión, en la entrega dos está mejor comentado, para las secciones.
+
+Disfrute leyendo :D
+
+# JUNES – Tienda Materiales de Construcción
+
+## Descripción del proyecto
+Este proyecto consiste en el diseño y maquetación de un sitio web para una empresa ficticia llamada **JUNES – Tienda de Materiales de Construcción**, desarrollado utilizando **HTML5, CSS3 y JavaScript básico**.
+
+El objetivo principal del proyecto es aplicar correctamente los conceptos de **maquetación web**, haciendo uso de **HTML semántico**, **Flexbox** y **CSS Grid**, 
+cuidando la estructura, organización y presentación visual del sitio.  
+El proyecto se enfoca únicamente en la parte **visual y estructural**, por lo que no incluye backend, bases de datos ni consumo de APIs, ni ningún tipo de backend.
+
+---
+
+## Temática
+Sitio web corporativo para una tienda de **materiales de construcción y ferretería**, que ofrece herramientas, materiales, productos de seguridad industrial y servicios relacionados.
+
+---
+
+## Tecnologías utilizadas
+- HTML5
+- CSS3
+- Flexbox
+- CSS Grid
+- JavaScript básico
+- Google Fonts
+
+---
+
+## Estructura del proyecto
+El proyecto está organizado de la siguiente manera:
+/proyecto
+├── index.html
+├── productos.html
+├── categorias.html
+├── nosotros.html
+├── servicios.html
+├── faq.html
+├── terminos.html
+├── privacidad.html
+├── css/
+│ ├── normalize.css
+│ └── styles.css
+├── js/
+│ └── scripts.js
+├── img/
+│ └── (imágenes del sitio, no voy a poner cada una)
+└── audio/
+└── Junes.mp3
+
+
+---
+
+## Uso de HTML semántico
+Se utilizaron etiquetas semánticas como:
+- `<header>`
+- `<nav>`
+- `<main>`
+- `<section>`
+- `<article>`
+- `<footer>`
+
+Esto permite una mejor organización del contenido y mejora la accesibilidad del sitio.
+
+---
+
+## Uso de Flexbox
+Flexbox fue utilizado principalmente para:
+- Alinear el contenido del **header** (logo, nombre y botón de música).
+- Distribuir los enlaces del **menú de navegación**.
+- Centrar contenido dentro de secciones como el hero y el modal de ayuda en línea.
+
+---
+
+## Uso de CSS Grid
+CSS Grid fue aplicado para:
+- La distribución de las **categorías** en la página `categorias.html`.
+- La organización de los **productos destacados**.
+- La estructura del **footer** y las secciones informativas.
+
+Se utilizó `auto-fit` y `minmax()` para lograr un diseño flexible y responsivo, en especial si se da el caso de necesitar agregar más categorías (ejemplo en el que se usó).
+
+---
+
+## Funcionalidades implementadas
+- Navegación funcional entre todas las páginas del sitio.
+- Menú desplegable de categorías utilizando únicamente CSS.
+- Reproductor de música controlado mediante JavaScript (solo funciona en la página que se encuentra actualmente).
+- Ventana emergente (modal) para la opción **Ayuda en línea**, mostrando información de contacto.
+- Enlaces desde las categorías hacia secciones específicas de la página de productos mediante anclas HTML.
+
+---
+
+## Páginas informativas
+El sitio incluye páginas informativas adicionales:
+- **Preguntas Frecuentes**
+- **Términos y Condiciones**
+- **Política de Privacidad y Seguridad**
+
+Estas páginas están enlazadas desde el footer y cuentan con estilos CSS reutilizables para mantener coherencia visual.
+
+---
+
+## Consideraciones finales
+Este proyecto simula el comportamiento y estructura de un sitio web corporativo real, cumpliendo con los requisitos establecidos y aplicando buenas prácticas de desarrollo web a nivel básico-intermedio.
+Así que muchas cosas no funcionan como deberían, solo lo simulan, para eso implementé el modal, para el servicio, y la ventana emergente para el carrito (para que quede claro).

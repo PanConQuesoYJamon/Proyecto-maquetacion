@@ -1,0 +1,727 @@
+html{
+    box-sizing: border-box;
+    font-size: 62.5%;/* 1rem = 10px: 10px/16px=62.5% */
+}
+
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/*FUENTES Y EL BODY*/
+body{
+    font-family: 'Josefin Sans', sans-serif;
+    font-size: 2rem;
+    line-height: 2;
+    background-image: url(../img/fondo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #333333;
+}
+
+/*Esto le da un efecto de transparencia al fondo, para que no moleste mucho al contenido*/
+body::before{
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.30);
+    z-index: -1; /* Esto hace que la capa vaya detrás del contenido */
+}
+
+/*GLOBALES*/
+h1,h2,h3{
+    font-family: 'Josefin Sans', sans-serif;
+    margin: 0 0 5rem 0;
+}
+
+h1{
+    font-size: 5rem;
+}
+
+h2{
+    font-size: 4rem;
+}
+
+h3{
+    font-size: 3.5rem;
+}
+
+/*CABECERAS Y NAVEGACIÓN*/
+.contenido-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 1rem 0;
+    gap: 3rem;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.logo-empresa{
+    width: auto;
+    height: auto;
+}
+
+.musica{
+    margin-top: 1rem;
+}
+
+#pone-la-musica{
+    background-color: gold;
+    border: none;
+    padding: 0.8rem 1rem;
+    font-size: 1.6rem;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#pone-la-musica:hover{
+    background-color: orange;
+}
+
+a{
+    text-decoration: none;
+    color: #1f2933;
+    font-weight: 600;
+}
+
+a:hover{
+    color: #d4a017;
+}
+
+h1 span{
+    color: #d4a017;
+}
+
+.nombre-sitio{
+    margin-top: 5rem;
+    text-align: center;
+}
+
+.contenedor{
+    max-width: 120rem;
+    margin: 0 auto;
+}
+
+.contenedor-navegacion{
+    background-color: #284264da;
+    font-size: 3rem;
+    border-width: 0.1rem;
+}
+
+.navegacion-principal{
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.nav-links{
+    display: flex;
+    gap: 2rem;
+}
+
+.menu-toggle{
+    display: none;
+    background: none;
+    border: none;
+    padding: 0.5rem;
+}
+
+.menu-toggle span{
+    display: block;
+    width: 2rem;
+    height: 0.25rem;
+    background-color: white;
+    margin-bottom: 0.5rem;
+}
+
+.navegacion-principal a {
+    color: white;
+    padding: 1rem 1rem;
+}
+
+.navegacion-principal a:hover {
+    background-color: #facc15;
+    color: #384858;
+}
+
+/*SUBMENU PARA LA PESTAÑA DE CATEGORÍAS EN LA NAVEGACIÓN*/
+.menu-categorias{
+    padding-top: 1rem;
+    position: relative;
+}
+
+/*Esto hace que el submenu este oculto por defecto*/
+.submenu-categorias{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    min-width: 20rem;
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.15);
+    display: none;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+/* Links del submenú */
+.submenu-categorias a {
+    background-color: #284264da;
+    padding: 1rem;
+    font-size: 1.6rem;
+    color: white;
+}
+
+.submenu-categorias a:hover {
+    background-color: #facc15;
+}
+
+/* Esto hace que submenu se muestre al pasar el mouse */
+.menu-categorias:hover .submenu-categorias {
+    display: flex;
+}
+
+.submenu-categorias.active{
+    display: flex;
+    position: static;
+    box-shadow: none;
+}
+
+/*FOOTER*/
+.site-footer{
+    background: #ffeea0dc;
+    margin-top: 5rem;
+    padding-top: 5rem;
+}
+
+.grid-footer{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 2rem;
+    justify-content: space-evenly;
+}
+
+.footer-menu a{
+    display: block;
+}
+
+/*Este fue el cambio que usted pidio*/
+.footer-menu .cambio-realizado{
+    color:#fda634
+}
+
+.site-footer h3{
+    margin-bottom: 1rem;
+}
+
+.copyright{
+    margin-top: 5rem;
+    text-align: center;
+    font-weight: 700;
+}
+
+.hero{
+    background-image: url(../img/junes.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    height: 40rem;
+    font-size: 6rem;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero p{
+    background-color: #fad355c2;
+    color: black;
+    padding: 2rem;
+}
+
+/*CATEGORIAS*/
+.listado-categorias{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.categorias{
+    padding-top: 5rem;
+}
+
+.categorias h2{
+    text-align: center;
+}
+
+.categoria a{
+    background-color: #1e3a5f;
+    color: white;
+    text-align: center;
+    display: block;
+    padding: 2rem;
+    font-size: 3rem;
+}
+
+.categoria a:hover{
+    background-color: #ff9900e3;
+    color: #1e3a5f;
+    border-bottom-right-radius: 1rem;
+}
+
+/*SOBRE NOSOTROS*/
+.sobre-nosotros{
+    background-image: linear-gradient(to right, transparent 50%, #1e3a5f 50%, #1e3a5f 100%);
+    padding: 10rem;
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: 100%, 120rem;
+}
+
+.sobre-nosotros-grid{
+    display: flex;
+    justify-content: flex-end;
+}
+
+.texto-nosotros{
+    flex-basis: 50%;
+    padding-left: 10rem;
+    color: white;
+}
+
+/*PRODUCTOS*/
+.contenido-principal{
+    padding-top: 5rem;
+}
+
+.listado-productos-destacados{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 2rem;
+    row-gap: 2rem;
+}
+
+.producto-destacado{
+    background-color: #1e3a5f;
+}
+.texto-producto-destacado{
+    text-align: center;
+    color: white;
+    padding: 2rem;
+}
+
+.texto-producto-destacado h3{
+    margin:0;
+}
+
+.texto-producto-destacado p{
+    margin:0 0 0.5rem 0;
+}
+
+.texto-producto-destacado .precio{
+    font-size: 3rem;
+    font-weight: 900;
+}
+
+.producto-destacado:nth-child(1){
+    grid-column-start: 1;
+    grid-column-end: 7;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+}
+
+.producto-destacado:nth-child(2){
+    grid-column-start: 1;
+    grid-column-end: 4;
+}
+
+.producto-destacado:nth-child(3){
+    grid-column-start: 4;
+    grid-column-end: 7;
+}
+
+.btn{
+    background-color: #facc15;
+    display: block;
+    color: white;
+    font-weight: 900;
+    text-transform: uppercase;
+    padding: 1rem;
+    transition: background-color 0.3s ease-out;
+    text-align: center;
+}
+
+.btn:hover{
+    cursor: pointer;
+    background-color: rgb(255, 230, 0);
+}
+
+/*Esto es para los botones de AGREGAR AL CARRITO*/
+.btn2{
+    background-color: #facc15;
+    display: block;
+    color: white;
+    font-weight: 900;
+    text-transform: uppercase;
+    padding: 1rem;
+    transition: background-color 0.3s ease-out;
+    text-align: center;
+}
+
+.btn2:hover{
+    cursor: pointer;
+    background-color: rgb(255, 230, 0);
+}
+
+.text-center{
+    text-align: center;
+}
+
+.max-width-30{
+    max-width: 30rem;
+}
+
+/*-----PÁGINA DE CATEGORÍAS-----*/
+.categorias-principales {
+    padding: 5rem 0;
+}
+
+.grid-categorias {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(32rem, 1fr));
+    gap: 3rem;
+    justify-items: center;
+}
+
+.categoria-principal {
+    background-color: #1e3a5f;
+    color: white;
+    border-radius: 1rem;
+    overflow: hidden;
+    max-width: 40rem;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.categoria-principal h3 {
+    margin: 2rem 2rem 1rem;
+}
+
+.categoria-principal ul {
+    list-style: none;
+    padding: 0 2rem;
+    margin-bottom: 2rem;
+}
+
+.categoria-principal ul li {
+    margin-bottom: 0.5rem;
+}
+
+.categoria-principal .btn {
+    margin: auto 2rem 2rem;
+}
+
+
+/*-----PÁGINA DE NOSOTROS/CONOCENOS como le quiera llamar-----*/
+.seccion-nosotros {
+    margin-bottom: 5rem;
+    background-color: #e69e5b;
+    padding: 2rem;
+}
+
+.mvv-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+    margin-bottom: 5rem;
+}
+
+.mvv {
+    background-color: #fad355;
+    padding: 3rem;
+    border-radius: 1rem;
+}
+
+.mvv ul {
+    padding-left: 2rem;
+}
+
+.trabaja-nosotros {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 4rem;
+    border-radius: 1rem;
+    text-align: center;
+}
+
+/*-----PÁGINAs DE PREGUNTAS FRECUENTES (FAQ) LA DE LOS TÉRMINOS Y LA DE PRIVACIDAD (me dio flojera hacer uno para cada una-----*/
+.contenido-principal section {
+    background-color: #1e3a5f;
+    padding: 4rem;
+    border-radius: 1rem;
+    max-width: 90rem;
+    margin: 0 auto 5rem auto;
+}
+
+/* Títulos principales */
+.contenido-principal h2 {
+    font-size: 4rem;
+    margin-bottom: 3rem;
+    color: white;
+}
+
+/* Subtítulos */
+.contenido-principal h3 {
+    font-size: 2.6rem;
+    margin-top: 3rem;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+/* Texto */
+.contenido-principal p {
+    font-size: 1.9rem;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+    color: white;
+}
+
+/* Listas (valores, puntos legales, etc.) */
+.contenido-principal ul {
+    margin-left: 2rem;
+    margin-bottom: 2rem;
+}
+
+.contenido-principal ul li {
+    font-size: 1.9rem;
+    margin-bottom: 1rem;
+}
+
+/* Preguntas frecuentes: destacar preguntas */
+.contenido-principal section h2 + p {
+    font-weight: 500;
+}
+
+/* MODAL AYUDA EN LÍNEA (o sea la ventana emergente de ayuda) */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.modal-contenido {
+    background-color: white;
+    padding: 4rem;
+    border-radius: 1rem;
+    max-width: 45rem;
+    width: 90%;
+    text-align: center;
+}
+
+.modal-contenido h3 {
+    margin-bottom: 2rem;
+    color: #1e3a5f;
+}
+
+.modal-contenido .telefono {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 2rem 0;
+}
+
+.modal-contenido .btn{
+    margin: 0 auto;
+    display: block;
+}
+
+/* Estilos TABLET FIRST */
+
+@media(max-width: 992px){
+
+    /*NAVEGACIÓN*/
+    .navegacion-principal{
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    h1{
+        font-size: 3.5rem;
+    }
+
+    .logo-empresa{
+        max-width: 150px;
+        height: auto;
+    }
+
+    .menu-toggle{
+        display: block;
+        align-self: flex-start;
+    }
+
+    .nav-links{
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 1.5rem;
+    }
+
+
+    .nav-links.active{
+        display: flex;
+    }
+
+    .contenido-header{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .hero{
+        height: auto;
+        padding: 5rem 2rem;
+        text-align: center;
+        font-size: 3rem;
+    }
+    .listado-categorias{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .listado-productos-destacados{
+        grid-template-columns: repeat(1, 1fr);
+        /* Esto hace que solo haya dos columnas en pantallas de 992px o menos */
+    }
+
+    .producto-destacado:nth-child(n){
+        grid-column: auto;
+        display: block;
+    }
+
+    .grid-footer{
+        grid-template-columns: repeat(1, 1fr);
+        text-align: center;
+        padding: 4rem;
+    }
+
+    .sobre-nosotros-grid{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .texto-nosotros{
+        flex-basis: 100%;
+        padding-left: 0;
+        text-align: center;
+    }
+}
+
+    /* Estilos MOBILE FIRST */
+
+@media(max-width: 600px){
+
+    /*NAVEGACIÓN*/
+    .navegacion-principal{
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    h1{
+        font-size: 3.5rem;
+    }
+
+    .logo-empresa{
+        max-width: 150px;
+        height: auto;
+    }
+
+    .menu-toggle{
+        display: block;
+        align-self: flex-start;
+    }
+
+    .nav-links{
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 1.5rem;
+    }
+
+
+    .nav-links.active{
+        display: flex;
+    }
+
+    .contenido-header{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .hero{
+        height: auto;
+        padding: 5rem 2rem;
+        text-align: center;
+        font-size: 3rem;
+    }
+    .listado-categorias{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .listado-productos-destacados{
+        grid-template-columns: repeat(1, 1fr);
+        /* Esto hace que solo haya dos columnas en pantallas de 992px o menos */
+    }
+
+    .producto-destacado:nth-child(n){
+        grid-column: auto;
+        display: block;
+    }
+
+    .grid-footer{
+        grid-template-columns: repeat(1, 1fr);
+        text-align: center;
+        padding: 4rem;
+    }
+
+    .sobre-nosotros-grid{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .texto-nosotros{
+        flex-basis: 100%;
+        padding-left: 0;
+        text-align: center;
+    }
+
+    .mvv-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(28rem, 1fr));
+        gap: 3rem;
+        padding: 2rem;
+    }
+}
